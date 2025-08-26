@@ -1,0 +1,9 @@
+click>=8.1.8
+# Minimal, working set for this app
+crewai==0.130.0
+fastapi==0.110.3
+python-dotenv==1.0.1
+pypdf==4.2.0
+uvicorn==0.30.1
+pydantic>=2.4.2,<3
+python-multipart==0.0.9
